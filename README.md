@@ -25,6 +25,8 @@ This project will be ran through mailing lists, group chats and meetings in a ma
 
 In Fum elections, there is no preference or party ranking of candidates. People vote for the candidate they prefer and then their vote is counted towards their party, with the most voted for candidates. Thus, everyone internally has a fair chance and you and I aren't limited by some internal hierarchy. Now, if you end up deciding you want to run for Fum against us, be it because you want to better represent your own opinions or because you end up disagreeing with the platform we draft, we will help you with the necessary preparations to do so. The heart of this project is democracy and student empowerment, and we shall honor that.
 
+Joining RunForFum doesn't require you to do anything at all, participation is entirely on a voluntary basis and you contribute however much or little you want.
+
 In order to join, send an email to letsrunforfum@gmail.com or fill out this form: https://forms.gle/TK4kXqRxpMw5JjYz7
 
 Hope to see you!
